@@ -1,4 +1,5 @@
 const TAB = '報名名單';
+const MAX_STUDENTS = 30;
 const HEAD = ['學員編號','報名編號','時間','學員姓名','學校與年級','飲食需求','加購選手註冊','家長姓名','聯絡電話','LINE ID','應繳費用','備註','對帳狀態','送出識別碼','送出內容指紋'];
 function json_(v) {
   return ContentService.createTextOutput(JSON.stringify(v)).setMimeType(ContentService.MimeType.JSON);
@@ -55,7 +56,7 @@ function save_(p) {
       }
       return receipt_(previous, p.requestId);
     }
-    if (lastRow - 1 + kids.length > 16) return {ok:false,code:'full'};
+    if (lastRow - 1 + kids.length > MAX_STUDENTS) return {ok:false,code:'full'};
     const stamp = Utilities.formatDate(new Date(),'Asia/Taipei','yyyy-MM-dd HH:mm:ss');
     const order = 'KL-' + p.requestId.replace(/-/g,'').slice(0,12).toUpperCase();
     const rows = kids.map((k,i) => [
