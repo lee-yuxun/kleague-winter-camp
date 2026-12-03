@@ -51,7 +51,8 @@ function save_(p) {
     const found = ids.flatMap(([key],i) => key === p.requestId ? [i+2] : []);
     if (found.length) {
       const previous = found.map(n => sheet.getRange(n,1,1,HEAD.length).getValues()[0]);
-      if (previous.length !== expected.length || previous.some((r,i) => r[0] !== expected[i] || r[14] !== digest)) {
+      if (previous.some(r => r[14] !== digest)) return {ok:false,code:'conflict'};
+      if (previous.length !== expected.length || previous.some((r,i) => r[0] !== expected[i])) {
         return {ok:false,code:'unavailable'};
       }
       return receipt_(previous, p.requestId);
@@ -82,3 +83,4 @@ function save_(p) {
 function receipt_(rows, requestId) {
   return {ok:true,requestId,orderId:rows[0][1],timestamp:rows[0][2],rowIds:rows.map(r=>r[0]),total:rows.reduce((sum,r)=>sum+Number(r[10]),0)};
 }
+

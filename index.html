@@ -850,11 +850,20 @@
     const status = document.getElementById('registrationStatus');
     const field = (id) => document.getElementById(id).value.trim();
     const student = (name,i) => form.querySelector('[name="' + name + '_' + i + '"]');
+    const pendingStorageKey = 'kleague-winter-camp:pending:' + REGISTRATION_ENDPOINT;
+    // Keep only an opaque ID in this tab. The server checks the content of any saved retry.
     let pending = null;
     let sending = false;
     if (REGISTRATION_ENDPOINT) {
       submit.disabled = false;
       status.textContent = '送出後須等主辦方通知確認名額及付款方式。';
+      try {
+        const savedId = sessionStorage.getItem(pendingStorageKey);
+        if (/^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i.test(savedId || '')) {
+          pending = {requestId:savedId,key:null};
+          status.textContent = '上次送出結果尚未確認。請在此分頁重新填寫原報名內容再送出；不要先付款。';
+        }
+      } catch (_) { /* The submit handler checks storage before sending. */ }
     } else {
       status.textContent = '線上報名尚未開放，請勿先付款。';
     }
@@ -880,11 +889,20 @@
         })
       };
       const key = JSON.stringify(payload);
-      if (pending && pending.key !== key) {
+      if (pending?.key != null && pending.key !== key) {
         status.textContent = '前一次送出結果還沒確認。請恢復原內容再重試，或先向主辦方確認，避免重複登記。';
         return;
       }
-      pending ||= {key,requestId:crypto.randomUUID()};
+      try {
+        if (!pending) {
+          const requestId = crypto.randomUUID();
+          sessionStorage.setItem(pendingStorageKey, requestId);
+          pending = {key,requestId};
+        }
+      } catch (_) {
+        status.textContent = '此瀏覽器無法保留報名識別碼，資料尚未送出。請允許網站使用分頁儲存後重試。';
+        return;
+      }
       const requestId = pending.requestId;
       sending = true;
       submit.disabled = true;
@@ -899,7 +917,13 @@
         });
         if (!response.ok) throw new Error('http');
         const receipt = await response.json();
+        if (receipt?.ok === false && (receipt.code === 'conflict' ||
+            (receipt.code === 'invalid' && pending.key === null))) {
+          status.textContent = '無法確認這次填寫與上次相同。請恢復原報名內容再重試，或向主辦方確認；不要另開分頁重報。';
+          return;
+        }
         if (receipt?.ok === false && ['invalid','full'].includes(receipt.code)) {
+          sessionStorage.removeItem(pendingStorageKey);
           pending = null;
           status.textContent = receipt.code === 'full' ? '剩餘名額不足，此次未存入任何學員。' : '資料未送出，請檢查欄位內容。';
           return;
@@ -911,6 +935,7 @@
             receipt.total !== payload.students.reduce((sum,s)=>sum+BASE_FEE+(s.hasMembership?MEMBERSHIP_FEE:0),0)) {
           throw new Error('receipt');
         }
+        sessionStorage.removeItem(pendingStorageKey);
         pending = null;
         document.getElementById('summaryOutput').textContent =
           '報名編號：'+receipt.orderId+'\n收到資料：'+count+' 位學員\n應繳費用：NT$ '+receipt.total.toLocaleString('zh-TW')+'\n請等主辦方通知確認名額與付款方式。';
@@ -920,7 +945,7 @@
         window.updatePriceCalculation();
         status.textContent = '資料已存入名單。這不是錄取或付款通知。';
       } catch (_) {
-        status.textContent = '目前無法確認是否存檔。資料仍在本頁，請保留原內容重試；不要先付款。';
+        status.textContent = '目前無法確認是否存檔。請在此分頁用原內容重試，不要另開分頁重報，也不要先付款。';
       } finally {
         controls.forEach(el=>{el.disabled=false;});
         sending = false;
@@ -930,3 +955,4 @@
   </script>
 </body>
 </html>
+
