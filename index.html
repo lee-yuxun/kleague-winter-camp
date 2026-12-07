@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2027 寒假足球無人機 1 日體驗營｜K 聯盟東部地區營運中心（宜蘭五結基地）</title>
+  <title>2027/1/30 五結寒假足球無人機 1 日體驗營｜K 聯盟東部地區營運中心（宜蘭五結基地）</title>
   <!-- 載入 Google Fonts: Noto Sans TC 與 Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -62,7 +62,7 @@
   <header class="sticky top-0 z-40 bg-navy-950/90 backdrop-blur-md border-b border-cyan-500/20">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2">
       <!-- 品牌識別 -->
-      <div class="flex items-center gap-2.5 cursor-pointer" onclick="switchTab('public')">
+      <div class="flex items-center gap-2.5 cursor-pointer">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-accent-cyan to-navy-700 flex items-center justify-center shadow-lg shadow-cyan-500/20 shrink-0">
           <i class="fa-solid fa-futbol text-white text-lg"></i>
         </div>
@@ -83,12 +83,8 @@
 
       <!-- 右側操作區：主辦方後台切換 + 報名按鈕 -->
       <div class="flex items-center gap-2 sm:gap-3">
-        <button id="adminToggleBtn" onclick="openAdminGate()" title="主辦方後台與 Google 試算表設定" class="bg-navy-800 hover:bg-navy-700 text-slate-300 hover:text-accent-cyan border border-slate-700 px-3 py-2 rounded-xl text-xs sm:text-sm font-bold transition flex items-center gap-1.5">
-          <i class="fa-solid fa-gear"></i>
-          <span class="hidden sm:inline">主辦方核對名單</span>
-        </button>
 
-        <a id="topRegisterBtn" href="#register" onclick="switchTab('public')" class="bg-gradient-to-r from-accent-gold to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-extrabold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-lg shadow-amber-500/25 transition transform active:scale-95 shrink-0">
+        <a id="topRegisterBtn" href="#register" class="bg-gradient-to-r from-accent-gold to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-extrabold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-xl shadow-lg shadow-amber-500/25 transition transform active:scale-95 shrink-0">
           立即報名 <i class="fa-solid fa-arrow-right ml-1"></i>
         </a>
       </div>
@@ -108,7 +104,7 @@
           <div class="lg:col-span-7 text-center lg:text-left">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-accent-cyan/40 text-accent-cyan text-xs sm:text-sm font-bold mb-5">
               <span class="w-2 h-2 rounded-full bg-accent-cyan animate-ping"></span>
-              2027 寒假限定｜名額限量 16 位｜無人載具 × 競技未來
+              <time datetime="2027-01-30">2027/1/30（六）</time>｜限額 30 位｜宜蘭五結
             </div>
 
             <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight tracking-tight mb-4">
@@ -139,8 +135,8 @@
                 <div class="font-bold text-sm sm:text-base text-white">國小三年級 ～ 國中三年級</div>
               </div>
               <div class="bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
-                <div class="text-xs text-slate-400 mb-0.5"><i class="fa-solid fa-users text-accent-gold mr-1"></i>剩餘名額</div>
-                <div id="heroRemainingSlots" class="font-bold text-sm sm:text-base text-accent-goldLight">限量 16 名（熱烈報名中）</div>
+                <div class="text-xs text-slate-400 mb-0.5"><i class="fa-solid fa-users text-accent-gold mr-1"></i>名額上限</div>
+                <div id="heroRemainingSlots" class="font-bold text-sm sm:text-base text-accent-goldLight">名額上限 30 名，以主辦方通知為準</div>
               </div>
               <div class="col-span-2 sm:col-span-1 bg-navy-800/80 border border-slate-700/80 rounded-xl p-3">
                 <div class="text-xs text-slate-400 mb-0.5"><i class="fa-solid fa-location-dot text-rose-400 mr-1"></i>上課基地</div>
@@ -235,7 +231,7 @@
             </div>
             <h3 class="text-xl font-extrabold text-white mb-2">安全隔離網實飛</h3>
             <p class="text-slate-300 text-sm leading-relaxed">
-              於五結基地架設「全罩式安全防護網」，採取 12–16 人精緻小班制，由主講講師與助教全程貼身指導起降與懸停。
+              於五結基地架設「全罩式安全防護網」，每梯最多 30 人，採分組教學，由主講講師與助教全程貼身指導起降與懸停。
             </p>
           </div>
           <div class="mt-5 pt-3 border-t border-slate-700/60 text-xs font-bold text-blue-400">
@@ -293,7 +289,7 @@
 
           <div class="p-6 sm:p-8 text-center relative">
             <div class="inline-block px-4 py-1 rounded-full bg-accent-gold text-navy-950 font-black text-xs sm:text-sm tracking-wider mb-3">
-              2027 寒假限定｜科技競技一日營
+              <time datetime="2027-01-30">2027/1/30（六）</time>｜08:45–16:30
             </div>
             <h3 class="text-3xl sm:text-4xl font-black text-white leading-tight mb-2">
               足球無人機 <span class="text-accent-cyanLight">1 日體驗營</span>
@@ -338,7 +334,7 @@
               </div>
               <div class="flex items-start gap-2">
                 <span class="text-accent-cyan font-bold shrink-0">👦 招生對象：</span>
-                <span class="text-slate-200">國小三年級 ～ 國中三年級（每梯限額 16 名）</span>
+                <span class="text-slate-200">國小三年級 ～ 國中三年級（每梯限額 30 名）</span>
               </div>
               <div class="flex items-start gap-2">
                 <span class="text-accent-gold font-bold shrink-0">🏅 選手進階：</span>
@@ -363,7 +359,7 @@
     <section id="schedule" class="py-16 sm:py-20 max-w-4xl mx-auto px-4 sm:px-6">
       <div class="text-center mb-12">
         <span class="text-accent-cyan font-bold text-sm tracking-widest uppercase">DAILY TIMETABLE</span>
-        <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">完整一日充實課表（08:45 – 16:30）</h2>
+        <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">1 月 30 日（六）課表｜08:45–16:30</h2>
         <p class="text-slate-400 mt-2 text-sm sm:text-base">循序漸進的實作節奏，讓零基礎學員也能在下午自信站上 3v3 賽場</p>
       </div>
 
@@ -524,7 +520,7 @@
             </div>
 
             <div class="mt-8 pt-4 border-t border-slate-700/80 text-xs text-slate-400">
-              * 為維護教學與飛行安全品質，每梯次滿 16 人即截止收單。
+              * 為維護教學與飛行安全品質，每梯次滿 30 人即截止收單。
             </div>
           </div>
 
@@ -598,11 +594,29 @@
       <div class="max-w-4xl mx-auto px-4 sm:px-6">
         <div class="text-center mb-10">
           <span class="text-accent-gold font-bold text-sm tracking-widest uppercase">ONLINE REGISTRATION</span>
-          <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">線上立即報名與即時費用試算</h2>
-          <p class="text-slate-400 mt-2 text-sm sm:text-base">填寫下方資料送出後，系統將自動同步至主辦方 Google 試算表並產生報名確認單</p>
+          <h2 class="text-2xl sm:text-4xl font-black text-white mt-1">報名方式與家長須知</h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base"><time datetime="2027-01-30">2027/1/30（六）</time> 08:45–16:30｜每梯 30 位，每次可填寫 1 至 4 位學員。送出不等於錄取，請等主辦方通知再付款。</p>
         </div>
 
-        <form id="registrationForm" class="bg-navy-800/90 border border-cyan-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8">
+        <ol aria-label="報名流程" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 mb-6 text-sm text-slate-200">
+          <li class="bg-navy-800 border border-cyan-500/30 rounded-xl p-4"><strong class="block text-cyan-200 mb-1">1. 填寫資料</strong>家長或監護人填寫學員、聯絡資料，並選擇是否加購。</li>
+          <li class="bg-navy-800 border border-cyan-500/30 rounded-xl p-4"><strong class="block text-cyan-200 mb-1">2. 核對費用</strong>檢查學員、聯絡方式和費用合計，確認後再送出。</li>
+          <li class="bg-navy-800 border border-cyan-500/30 rounded-xl p-4"><strong class="block text-cyan-200 mb-1">3. 保存報名編號</strong>取得編號表示資料已存入名單，尚未確認錄取。</li>
+          <li class="bg-navy-800 border border-cyan-500/30 rounded-xl p-4"><strong class="block text-cyan-200 mb-1">4. 等通知再付款</strong>主辦方確認名額並通知付款方式後再繳費。</li>
+        </ol>
+        <nav aria-label="主辦方聯絡管道" class="mb-6 flex flex-wrap gap-3">
+          <a href="https://line.me/R/ti/p/%40643tetqv" target="_blank" rel="noopener noreferrer" class="inline-flex rounded-xl border border-emerald-500/40 bg-navy-800 px-4 py-3 text-sm font-bold text-emerald-200 hover:bg-navy-700">加入官方 LINE：@643tetqv</a>
+          <a href="https://www.facebook.com/share/g/1A8F6pDU1T/" target="_blank" rel="noopener noreferrer" class="inline-flex rounded-xl border border-cyan-500/40 bg-navy-800 px-4 py-3 text-sm font-bold text-cyan-200 hover:bg-navy-700">Facebook 社團</a>
+        </nav>
+        <details class="mb-6 rounded-xl border border-slate-700 bg-navy-800 p-4 text-sm text-slate-200">
+          <summary class="cursor-pointer font-bold text-white">家長須知：資料用途、進度查詢與退費詢問</summary>
+          <ul class="list-disc space-y-2 ps-5 mt-3">
+            <li>資料供主辦方處理報名、聯繫及營隊安排。請勿填入身分證字號、信用卡或銀行帳號。</li>
+            <li>如需更正、查詢、取消或詢問退費，請透過官方 LINE 向主辦方提供報名編號。繳費後請留存付款憑證。</li>
+            <li>若沒收到報名編號，請在同一分頁以原資料重試，不要另開分頁重報或先付款。</li>
+          </ul>
+        </details>
+        <form id="registrationForm" method="post" class="bg-navy-800/90 border border-cyan-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl space-y-8">
           <!-- 團報人數選擇與即時費用試算看板 -->
           <div class="bg-navy-950/90 border-2 border-accent-gold/60 rounded-2xl p-5 sm:p-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-800">
@@ -631,7 +645,7 @@
                 <div id="calcMemberLine" class="text-cyan-300">K 聯盟選手註冊加購：NT$ 250 × 0 人 = NT$ 0</div>
               </div>
               <div class="text-left sm:text-right bg-navy-900/90 px-4 py-2.5 rounded-xl border border-amber-500/30">
-                <span class="text-xs text-slate-400 block">應繳報名總金額</span>
+                <span class="text-xs text-slate-400 block">報名費用合計（此頁不收款）</span>
                 <span id="totalPriceDisplay" class="text-3xl font-black text-accent-gold">NT$ 4,000</span>
               </div>
             </div>
@@ -652,7 +666,7 @@
           <div>
             <h3 class="text-lg font-extrabold text-white mb-4 flex items-center gap-2">
               <span class="w-7 h-7 rounded-lg bg-accent-cyan text-navy-950 text-sm font-black flex items-center justify-center">2</span>
-              家長聯絡與匯款對帳資訊
+              家長聯絡資料
             </h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
@@ -665,12 +679,9 @@
               </div>
               <div>
                 <label for="parentLine" class="block text-xs font-bold text-slate-300 mb-1.5">家長 Line ID 或顯示名稱 <span class="text-rose-400">*</span></label>
-                <input type="text" id="parentLine" required placeholder="方便傳送行前通知與活動照片" class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none" />
+                <input type="text" id="parentLine" required placeholder="方便聯繫與傳送行前通知" class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none" />
               </div>
-              <div>
-                <label for="bankLastFive" class="block text-xs font-bold text-slate-300 mb-1.5">匯款帳號後五碼（選填，若已轉帳可先填寫）</label>
-                <input type="text" id="bankLastFive" maxlength="10" placeholder="例如：12345（尚未轉帳可留空）" class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none" />
-              </div>
+
             </div>
           </div>
 
@@ -680,13 +691,20 @@
             <textarea id="notes" rows="2" placeholder="若有特殊照護需求或疑問請在此說明..." class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none"></textarea>
           </div>
 
+          <section id="registrationReview" hidden aria-labelledby="reviewHeading" class="rounded-xl border border-cyan-500/40 bg-navy-950 p-4">
+            <h3 id="reviewHeading" tabindex="-1" class="font-bold text-white mb-2">核對本次報名</h3>
+            <p id="reviewSummary" class="whitespace-pre-wrap break-words text-sm text-slate-200"></p>
+            <button id="editRegistrationBtn" type="button" class="mt-3 underline text-sm text-cyan-200">返回修改資料</button>
+          </section>
+
           <!-- 送出按鈕 -->
           <div class="pt-2">
-            <button type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-accent-gold via-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-black text-lg py-4 rounded-2xl shadow-xl shadow-amber-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
-              <i class="fa-solid fa-paper-plane"></i> 確認送出報名並寫入名單
+            <p id="registrationStatus" role="status" class="mb-3 text-sm text-amber-200">正在檢查報名服務…</p>
+            <button disabled type="submit" id="submitBtn" class="w-full bg-gradient-to-r from-accent-gold via-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-navy-950 font-black text-lg py-4 rounded-2xl shadow-xl shadow-amber-500/25 transition transform active:scale-[0.99] flex items-center justify-center gap-2">
+              <span id="submitLabel">核對報名資料與費用</span>
             </button>
             <p class="text-center text-xs text-slate-400 mt-3">
-              送出後資料將同步傳送至主辦方名單總表，並產生專屬報名確認單供您留存。
+              核對時不會送出資料。確認送出並成功存檔後，才會取得報名編號。
             </p>
           </div>
         </form>
@@ -695,165 +713,7 @@
   </main>
 
   <!-- ==================== 視圖二：主辦方即時核對後台（預設密碼 1630） ==================== -->
-  <section id="adminView" class="hidden min-h-screen py-10 bg-navy-950">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 space-y-8">
-      <!-- 後台頂部標題列 -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-navy-900 border border-cyan-500/30 rounded-3xl p-6">
-        <div>
-          <div class="inline-flex items-center gap-2 text-accent-cyan text-xs font-bold mb-1">
-            <i class="fa-solid fa-shield-halved"></i> 主辦方專屬管理後台｜K LEAGUE 東部地區營運中心
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-white">寒假足球無人機體驗營｜報名名單與對帳中心</h2>
-        </div>
-        <div class="flex flex-wrap items-center gap-3">
-          <button onclick="switchTab('public')" class="bg-navy-800 hover:bg-navy-700 text-slate-200 border border-slate-600 px-4 py-2.5 rounded-xl text-sm font-bold transition">
-            <i class="fa-solid fa-arrow-left mr-1"></i> 返回公開報名頁
-          </button>
-          <button onclick="exportToCSV()" class="bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2.5 rounded-xl text-sm font-extrabold shadow-lg transition flex items-center gap-2">
-            <i class="fa-solid fa-file-csv"></i> 一鍵匯出 CSV 表格
-          </button>
-          <a id="openGoogleSheetLink" href="#" target="_blank" rel="noopener noreferrer" class="hidden bg-blue-600 hover:bg-blue-500 text-white px-4 py-2.5 rounded-xl text-sm font-extrabold shadow-lg transition flex items-center gap-2">
-            <i class="fa-solid fa-table"></i> 開啟 Google 試算表
-          </a>
-        </div>
-      </div>
 
-      <!-- 統計數據卡片 -->
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-5">
-          <div class="text-xs text-slate-400 font-bold">總報名學員數（限量 16 位）</div>
-          <div id="statTotalStudents" class="text-3xl font-black text-white mt-1">0 人</div>
-        </div>
-        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-5">
-          <div class="text-xs text-slate-400 font-bold">加購 K 聯盟選手註冊</div>
-          <div id="statTotalMembers" class="text-3xl font-black text-accent-cyan mt-1">0 人</div>
-        </div>
-        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-5">
-          <div class="text-xs text-slate-400 font-bold">預估應收總金額</div>
-          <div id="statTotalRevenue" class="text-3xl font-black text-accent-gold mt-1">NT$ 0</div>
-        </div>
-        <div class="bg-navy-900 border border-slate-800 rounded-2xl p-5">
-          <div class="text-xs text-slate-400 font-bold">已核對收款金額</div>
-          <div id="statPaidRevenue" class="text-3xl font-black text-emerald-400 mt-1">NT$ 0</div>
-        </div>
-      </div>
-
-      <!-- Google 試算表自動同步設定面板 -->
-      <div class="bg-navy-900 border border-cyan-500/30 rounded-3xl p-6 space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-800 pb-4">
-          <div>
-            <h3 class="text-lg font-extrabold text-white flex items-center gap-2">
-              <i class="fa-brands fa-google-drive text-accent-cyan"></i> Google 試算表（Google Sheets）自動同步設定
-            </h3>
-            <p class="text-xs text-slate-400 mt-0.5">
-              將您的 Google Apps Script 部署網址貼於下方，家長在任何手機/電腦送出報名時，名單將自動寫入您的 Google 硬碟試算表！
-            </p>
-          </div>
-          <span id="sheetSyncStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30">
-            <span class="w-2 h-2 rounded-full bg-amber-400"></span> 尚未設定試算表 Webhook
-          </span>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-          <div class="lg:col-span-6">
-            <label class="block text-xs font-bold text-slate-300 mb-1.5">Google Apps Script 網頁應用程式網址（Webhook URL）</label>
-            <input type="url" id="gasUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec" class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none" />
-          </div>
-          <div class="lg:col-span-4">
-            <label class="block text-xs font-bold text-slate-300 mb-1.5">您的 Google 試算表檢視連結（選填，方便快速開啟）</label>
-            <input type="url" id="sheetUrlInput" placeholder="https://docs.google.com/spreadsheets/d/..." class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none" />
-          </div>
-          <div class="lg:col-span-2 flex items-end gap-2">
-            <button onclick="saveGoogleConfig()" class="w-full bg-accent-cyan hover:bg-cyan-400 text-navy-950 font-black py-2.5 px-4 rounded-xl text-sm transition">
-              儲存設定
-            </button>
-          </div>
-        </div>
-
-        <!-- 折疊式：一鍵複製 Google Apps Script 程式碼教學 -->
-        <details class="bg-navy-950/80 border border-slate-800 rounded-2xl p-4">
-          <summary class="cursor-pointer text-sm font-bold text-cyan-300 flex items-center justify-between">
-            <span><i class="fa-solid fa-code mr-1.5"></i> 點此展開：如何 3 分鐘建立 Google 硬碟試算表接收器（附一鍵複製程式碼）</span>
-            <span class="text-xs text-slate-400">點擊展開/收合</span>
-          </summary>
-          <div class="mt-4 space-y-3 text-xs sm:text-sm text-slate-300 border-t border-slate-800 pt-4">
-            <ol class="list-decimal list-inside space-y-1.5">
-              <li>在您的 Google 硬碟新增一份 <strong>Google 試算表</strong>，將工作表分頁命名為 <code class="bg-navy-800 px-1.5 py-0.5 rounded text-amber-300">報名名單總表</code>。</li>
-              <li>點擊上方選單 <strong>擴充功能 → Apps Script</strong>，清空預設內容並貼上以下程式碼：</li>
-            </ol>
-            <div class="relative bg-black/60 border border-slate-700 rounded-xl p-3 font-mono text-xs text-emerald-300 overflow-x-auto">
-              <button onclick="copyGasCode()" class="absolute top-2.5 right-2.5 bg-navy-800 hover:bg-navy-700 text-white px-3 py-1.5 rounded-lg text-xs font-sans font-bold border border-slate-600">
-                <i class="fa-solid fa-copy mr-1"></i> 複製 Apps Script 程式碼
-              </button>
-              <pre id="gasCodeBlock" class="pt-6 sm:pt-0">function doPost(e) {
-  var ss = SpreadsheetApp.getActiveSpreadsheet();
-  var sheet = ss.getSheetByName("報名名單總表") || ss.getSheets()[0];
-  
-  // 若第一列為空，自動建立標準表頭
-  if (sheet.getLastRow() === 0) {
-    sheet.appendRow([
-      "報名時間", "報名編號", "學員姓名", "就讀年級", "飲食需求",
-      "加購選手註冊(+250)", "家長姓名", "聯絡電話", "Line ID",
-      "匯款帳號後五碼", "應繳金額", "備註", "對帳狀態"
-    ]);
-  }
-  
-  var data = JSON.parse(e.postData.contents);
-  var rows = data.rows || [];
-  
-  rows.forEach(function(r) {
-    sheet.appendRow([
-      r.timestamp, r.orderId, r.studentName, r.studentGrade, r.diet,
-      r.hasMembership ? "是 (+250)" : "否", r.parentName, "'" + r.parentPhone,
-      r.parentLine, r.bankLastFive ? "'" + r.bankLastFive : "", r.amount, r.notes, "未對帳"
-    ]);
-  });
-  
-  return ContentService.createTextOutput(JSON.stringify({ status: "success", count: rows.length }))
-    .setMimeType(ContentService.MimeType.JSON);
-}</pre>
-            </div>
-            <p>3. 點擊右上角 <strong>部署 → 新增部署作業 → 類型選擇「網頁應用程式」</strong>，執行身分選「我」，誰可以存取選<strong>「所有人」</strong>，部署後複製產生的 <code>/exec</code> 網址貼入上方欄位並儲存即可！</p>
-            <p class="text-amber-300/90 text-xs">💡 提示：若您將網頁上傳至網站空間分享給多人，也可直接打開此 HTML 檔案，將網址貼入程式碼頂部的 <code>DEFAULT_GOOGLE_SCRIPT_URL</code> 變數中，所有家長開啟網頁時就會自動套用該網址。</p>
-          </div>
-        </details>
-      </div>
-
-      <!-- 即時報名名單核對表格 -->
-      <div class="bg-navy-900 border border-slate-800 rounded-3xl overflow-hidden shadow-xl">
-        <div class="p-5 sm:p-6 border-b border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <h3 class="text-lg font-extrabold text-white">即時報名學員核對總表（每位學員獨立一列）</h3>
-          <div class="flex items-center gap-2 text-xs text-slate-400">
-            <span id="cloudStatusIndicator" class="inline-flex items-center gap-1.5 text-emerald-400 font-bold">
-              <i class="fa-solid fa-cloud"></i> 雲端與本機資料庫已連線
-            </span>
-          </div>
-        </div>
-
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="bg-navy-950 text-slate-300 border-b border-slate-800">
-                <th class="py-3.5 px-4 font-bold">報名編號 / 時間</th>
-                <th class="py-3.5 px-4 font-bold">學員姓名 / 年級</th>
-                <th class="py-3.5 px-4 font-bold">飲食需求</th>
-                <th class="py-3.5 px-4 font-bold">選手註冊</th>
-                <th class="py-3.5 px-4 font-bold">家長聯絡資訊</th>
-                <th class="py-3.5 px-4 font-bold">後五碼</th>
-                <th class="py-3.5 px-4 font-bold">單人金額</th>
-                <th class="py-3.5 px-4 font-bold">對帳狀態（點擊切換）</th>
-              </tr>
-            </thead>
-            <tbody id="adminTableBody" class="divide-y divide-slate-800/80 text-slate-200">
-              <tr>
-                <td colspan="8" class="py-10 text-center text-slate-500">目前尚無報名資料，可先至前台填寫測試報名！</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- 頁尾 -->
   <footer class="bg-navy-950 border-t border-slate-800 py-8 text-center text-xs text-slate-400">
@@ -865,26 +725,7 @@
   </footer>
 
   <!-- ==================== 彈窗 1：主辦方密碼驗證 Modal ==================== -->
-  <div id="adminPassModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-navy-900 border-2 border-accent-cyan rounded-3xl max-w-sm w-full p-6 shadow-2xl relative">
-      <button onclick="closeAdminPassModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-navy-800 text-slate-400 hover:text-white flex items-center justify-center">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <div class="text-center mb-4">
-        <div class="w-12 h-12 rounded-2xl bg-cyan-500/20 text-accent-cyan flex items-center justify-center text-xl mx-auto mb-2">
-          <i class="fa-solid fa-lock"></i>
-        </div>
-        <h3 class="text-xl font-black text-white">主辦方後台驗證</h3>
-        <p class="text-xs text-slate-400 mt-1">請輸入管理密碼檢視報名名單與試算表設定<br/>（預設密碼：<span class="text-accent-gold font-bold">1630</span>）</p>
-      </div>
-      <form id="adminPassForm" class="space-y-4">
-        <input type="password" id="adminPassInput" placeholder="請輸入管理密碼" class="w-full bg-navy-950 border border-slate-700 focus:border-accent-cyan rounded-xl px-4 py-3 text-center text-lg tracking-widest text-white focus:outline-none" required />
-        <button type="submit" class="w-full bg-accent-cyan hover:bg-cyan-400 text-navy-950 font-black py-3 rounded-xl transition">
-          進入核對後台
-        </button>
-      </form>
-    </div>
-  </div>
+
 
   <!-- ==================== 彈窗 2：報名成功確認單 Modal ==================== -->
   <div id="successModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
@@ -897,16 +738,8 @@
         <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-3xl mx-auto mb-3 border border-emerald-500/40">
           <i class="fa-solid fa-circle-check"></i>
         </div>
-        <h3 class="text-2xl font-black text-white">報名資料已成功送出！</h3>
-        <p id="syncResultSubtitle" class="text-sm text-cyan-300 mt-1">資料已寫入系統，請複製下方「報名摘要」傳送至官方 Line 完成核對</p>
-      </div>
-
-      <!-- 匯款資訊預留區 -->
-      <div class="bg-amber-500/10 border border-accent-gold/50 rounded-2xl p-4 mb-4 text-xs sm:text-sm space-y-1">
-        <div class="font-extrabold text-amber-300"><i class="fa-solid fa-building-columns mr-1"></i> 匯款轉帳資訊（完成轉帳後請通知官方 Line）</div>
-        <div class="text-slate-200">銀行代碼：<span class="font-bold text-white">[請填入銀行代碼與名稱，例如：004 臺灣銀行]</span></div>
-        <div class="text-slate-200">匯款帳號：<span class="font-bold text-white">[請填入匯款帳號]</span></div>
-        <div class="text-slate-200">戶名：<span class="font-bold text-white">[請填入戶名]</span></div>
+        <h3 class="text-2xl font-black text-white">已收到報名資料</h3>
+        <p id="syncResultSubtitle" class="text-sm text-cyan-300 mt-1">這不是錄取或付款通知。請等主辦方確認名額與付款方式。</p>
       </div>
 
       <!-- 報名摘要文字框 -->
@@ -933,142 +766,6 @@
 
   <!-- ==================== 核心邏輯與雙引擎同步模組 ==================== -->
   <script type="module">
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import { getFirestore, collection, doc, setDoc, updateDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
-    // =========================================================================
-    // 【主辦方永久設定區】您可直接將部署好的 Google Apps Script 網址貼在下方引號內
-    // 這樣分享給任何家長開啟時，無需手動設定就能直接寫入您的 Google 試算表！
-    // =========================================================================
-    const DEFAULT_GOOGLE_SCRIPT_URL = ""; 
-    const DEFAULT_GOOGLE_SHEET_LINK = "";
-    const ADMIN_PASSWORD = "1630";
-
-    // 價格常數
-    const BASE_FEE = 4000;
-    const MEMBERSHIP_FEE = 250;
-    const MAX_SLOTS = 16;
-
-    // 記憶體狀態儲存（確保即使離線也能完整運作）
-    let allRegistrations = [];
-    let isAdminUnlocked = false;
-    let db = null;
-    let auth = null;
-    let currentUser = null;
-    const appId = typeof __app_id !== 'undefined' ? __app_id : 'kleague-yilan-camp-2027';
-
-    // 取得目前生效的 Google Apps Script URL（優先讀取設定值，其次讀取程式碼常數）
-    let runtimeGasUrl = DEFAULT_GOOGLE_SCRIPT_URL;
-    let runtimeSheetUrl = DEFAULT_GOOGLE_SHEET_LINK;
-
-    // 初始化 Firebase 雲端即時資料庫（用於多人跨裝置即時同步名單）
-    async function initCloudDatabase() {
-      try {
-        if (typeof __firebase_config !== 'undefined' && __firebase_config) {
-          const firebaseConfig = JSON.parse(__firebase_config);
-          const app = initializeApp(firebaseConfig);
-          auth = getAuth(app);
-          db = getFirestore(app);
-
-          // 優先使用環境 Token 登入，否則匿名登入
-          if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-            await signInWithCustomToken(auth, __initial_auth_token);
-          } else {
-            await signInAnonymously(auth);
-          }
-
-          onAuthStateChanged(auth, (user) => {
-            currentUser = user;
-            if (user && db) {
-              subscribeRegistrations();
-              subscribeSettings();
-            }
-          });
-        }
-      } catch (err) {
-        console.warn("雲端資料庫未啟用或初始化略過，將使用本機與 Google 試算表模式:", err);
-      }
-    }
-
-    // 監聽雲端報名名單（遵守嚴格路徑規範）
-    function subscribeRegistrations() {
-      if (!db || !currentUser) return;
-      const colRef = collection(db, 'artifacts', appId, 'public', 'data', 'camp_registrations');
-      onSnapshot(colRef, (snapshot) => {
-        const list = [];
-        snapshot.forEach((docSnap) => {
-          list.push({ id: docSnap.id, ...docSnap.data() });
-        });
-        // 依建立時間新到舊排序（在記憶體中排序，不使用 orderBy）
-        list.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
-        allRegistrations = list;
-        updateRemainingSlotsUI();
-        renderAdminTable();
-      }, (error) => {
-        console.error("讀取報名名單失敗:", error);
-      });
-    }
-
-    // 監聽雲端共享設定（讓主辦方在後台儲存 Google 網址後，所有開啟網頁的人自動生效）
-    function subscribeSettings() {
-      if (!db || !currentUser) return;
-      const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'camp_settings', 'google_sync');
-      onSnapshot(docRef, (docSnap) => {
-        if (docSnap.exists()) {
-          const data = docSnap.data();
-          if (data.gasUrl) runtimeGasUrl = data.gasUrl;
-          if (data.sheetUrl) runtimeSheetUrl = data.sheetUrl;
-          syncSettingsToUI();
-        }
-      }, (error) => {
-        console.error("讀取設定失敗:", error);
-      });
-    }
-
-    // 更新網頁上的剩餘名額顯示
-    function updateRemainingSlotsUI() {
-      const remainingEl = document.getElementById('heroRemainingSlots');
-      if (!remainingEl) return;
-      const count = allRegistrations.length;
-      const left = Math.max(0, MAX_SLOTS - count);
-      if (count > 0) {
-        remainingEl.textContent = left > 0 ? `剩餘 ${left} 名（已報名 ${count}/${MAX_SLOTS}）` : `已額滿（候補登記中）`;
-      } else {
-        remainingEl.textContent = `限量 16 名（熱烈報名中）`;
-      }
-    }
-
-    // 同步 Google 設定到後台介面
-    function syncSettingsToUI() {
-      const gasInput = document.getElementById('gasUrlInput');
-      const sheetInput = document.getElementById('sheetUrlInput');
-      const badge = document.getElementById('sheetSyncStatusBadge');
-      const openLink = document.getElementById('openGoogleSheetLink');
-
-      if (gasInput && runtimeGasUrl) gasInput.value = runtimeGasUrl;
-      if (sheetInput && runtimeSheetUrl) sheetInput.value = runtimeSheetUrl;
-
-      if (badge) {
-        if (runtimeGasUrl) {
-          badge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30";
-          badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> 已連線 Google 試算表自動寫入`;
-        } else {
-          badge.className = "inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30";
-          badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-amber-400"></span> 尚未設定試算表 Webhook`;
-        }
-      }
-
-      if (openLink) {
-        if (runtimeSheetUrl) {
-          openLink.href = runtimeSheetUrl;
-          openLink.classList.remove('hidden');
-        } else {
-          openLink.classList.add('hidden');
-        }
-      }
-    }
-
     // 顯示自訂 Toast 通知
     window.showToast = function(message) {
       const toast = document.getElementById('toastMsg');
@@ -1137,347 +834,6 @@
       document.getElementById('totalPriceDisplay').textContent = `NT$ ${grandTotal.toLocaleString()}`;
     };
 
-    // 產生專屬報名編號
-    function generateOrderId() {
-      const now = new Date();
-      const mm = String(now.getMonth() + 1).padStart(2, '0');
-      const dd = String(now.getDate()).padStart(2, '0');
-      const rand = Math.floor(1000 + Math.random() * 9000);
-      return `KL-${mm}${dd}-${rand}`;
-    }
-
-    // 格式化目前時間字串
-    function getFormattedTimestamp() {
-      const now = new Date();
-      return now.toLocaleString('zh-TW', { hour12: false });
-    }
-
-    // 表單送出處理：同時寫入 Google 試算表 Webhook 與雲端資料庫
-    document.getElementById('registrationForm').addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const submitBtn = document.getElementById('submitBtn');
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> 正在同步報名資料至系統...`;
-
-      try {
-        const count = parseInt(document.getElementById('studentCount').value, 10) || 1;
-        const parentName = document.getElementById('parentName').value.trim();
-        const parentPhone = document.getElementById('parentPhone').value.trim();
-        const parentLine = document.getElementById('parentLine').value.trim();
-        const bankLastFive = document.getElementById('bankLastFive').value.trim();
-        const notes = document.getElementById('notes').value.trim();
-
-        const orderId = generateOrderId();
-        const timestamp = getFormattedTimestamp();
-        const createdAtMs = Date.now();
-
-        const rowsToSend = [];
-        const summaryStudentLines = [];
-        let grandTotal = 0;
-
-        for (let i = 1; i <= count; i++) {
-          const studentName = document.querySelector(`[name="studentName_${i}"]`).value.trim();
-          const studentGrade = document.querySelector(`[name="studentGrade_${i}"]`).value.trim();
-          const diet = document.querySelector(`[name="studentDiet_${i}"]`).value.trim();
-          const hasMembership = document.querySelector(`[name="studentMember_${i}"]`).checked;
-          const amount = BASE_FEE + (hasMembership ? MEMBERSHIP_FEE : 0);
-          grandTotal += amount;
-
-          const rowRecord = {
-            rowId: `${orderId}-${i}`,
-            timestamp,
-            createdAtMs,
-            orderId,
-            studentName,
-            studentGrade,
-            diet,
-            hasMembership,
-            parentName,
-            parentPhone,
-            parentLine,
-            bankLastFive,
-            amount,
-            notes,
-            paymentStatus: '未對帳'
-          };
-
-          rowsToSend.push(rowRecord);
-          summaryStudentLines.push(
-            `  ${i}. ${studentName}（${studentGrade}｜飲食：${diet}｜${hasMembership ? '含選手註冊 +$250' : '基礎方案'}｜小計 $${amount.toLocaleString()}）`
-          );
-        }
-
-        // 1. 傳送至 Google Apps Script（自動寫入 Google 試算表）
-        let googleSyncSuccess = false;
-        if (runtimeGasUrl) {
-          try {
-            await fetch(runtimeGasUrl, {
-              method: 'POST',
-              mode: 'no-cors',
-              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-              body: JSON.stringify({ rows: rowsToSend })
-            });
-            googleSyncSuccess = true;
-          } catch (gasErr) {
-            console.error("Google 試算表同步發生錯誤:", gasErr);
-          }
-        }
-
-        // 2. 寫入雲端 Firestore 資料庫（供後台即時檢視與多人同步）
-        if (db && currentUser) {
-          for (const item of rowsToSend) {
-            const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'camp_registrations', item.rowId);
-            await setDoc(docRef, item);
-          }
-        } else {
-          // 離線備援寫入記憶體
-          allRegistrations = [...rowsToSend, ...allRegistrations];
-          updateRemainingSlotsUI();
-          renderAdminTable();
-        }
-
-        // 3. 產生報名摘要確認單
-        const summaryText = [
-          `【K LEAGUE 東部地區營運中心｜寒假足球無人機 1 日體驗營 報名確認單】`,
-          `報名編號：${orderId}`,
-          `報名時間：${timestamp}`,
-          `上課地點：宜蘭縣五結鄉上四村福德路 163 號`,
-          `----------------------------------------`,
-          `報名人數：${count} 位`,
-          `學員明細：`,
-          ...summaryStudentLines,
-          `----------------------------------------`,
-          `家長聯絡人：${parentName}`,
-          `聯絡電話：${parentPhone}`,
-          `Line ID：${parentLine}`,
-          bankLastFive ? `匯款後五碼：${bankLastFive}` : `匯款後五碼：（尚未填寫，轉帳後請私訊告知）`,
-          `應繳總金額：NT$ ${grandTotal.toLocaleString()} 元`,
-          notes ? `特殊備註：${notes}` : null,
-          `----------------------------------------`,
-          `請複製此確認單傳送至官方 Line，專人將為您核對款項與保留名額！`
-        ].filter(Boolean).join('\n');
-
-        document.getElementById('summaryOutput').textContent = summaryText;
-        document.getElementById('syncResultSubtitle').textContent = googleSyncSuccess
-          ? '✅ 資料已自動同步寫入 Google 試算表！請複製摘要傳送至官方 Line'
-          : '✅ 報名資料已建立！請複製下方「報名摘要」傳送至官方 Line 完成核對';
-
-        document.getElementById('successModal').classList.remove('hidden');
-        document.getElementById('registrationForm').reset();
-        renderStudentFields(1);
-        window.updatePriceCalculation();
-      } catch (err) {
-        console.error(err);
-        window.showToast('送出過程發生異常，請稍後再試。');
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = `<i class="fa-solid fa-paper-plane"></i> 確認送出報名並寫入名單`;
-      }
-    });
-
-    // ==================== 主辦方後台管理功能 ====================
-    window.openAdminGate = function() {
-      if (isAdminUnlocked) {
-        window.switchTab('admin');
-      } else {
-        document.getElementById('adminPassModal').classList.remove('hidden');
-        document.getElementById('adminPassInput').focus();
-      }
-    };
-
-    window.closeAdminPassModal = function() {
-      document.getElementById('adminPassModal').classList.add('hidden');
-    };
-
-    document.getElementById('adminPassForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const inputVal = document.getElementById('adminPassInput').value.trim();
-      if (inputVal === ADMIN_PASSWORD) {
-        isAdminUnlocked = true;
-        document.getElementById('adminPassInput').value = '';
-        window.closeAdminPassModal();
-        window.switchTab('admin');
-        window.showToast('驗證成功，歡迎進入主辦方核對後台！');
-      } else {
-        window.showToast('管理密碼錯誤（預設密碼為 1630）');
-      }
-    });
-
-    window.switchTab = function(tabName) {
-      const publicView = document.getElementById('publicView');
-      const adminView = document.getElementById('adminView');
-      const publicNavLinks = document.getElementById('publicNavLinks');
-
-      if (tabName === 'admin') {
-        publicView.classList.add('hidden');
-        adminView.classList.remove('hidden');
-        publicNavLinks.classList.add('hidden');
-        syncSettingsToUI();
-        renderAdminTable();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      } else {
-        adminView.classList.add('hidden');
-        publicView.classList.remove('hidden');
-        publicNavLinks.classList.remove('hidden');
-      }
-    };
-
-    // 儲存 Google 試算表設定
-    window.saveGoogleConfig = async function() {
-      const gasUrl = document.getElementById('gasUrlInput').value.trim();
-      const sheetUrl = document.getElementById('sheetUrlInput').value.trim();
-
-      runtimeGasUrl = gasUrl;
-      runtimeSheetUrl = sheetUrl;
-      syncSettingsToUI();
-
-      if (db && currentUser) {
-        try {
-          const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'camp_settings', 'google_sync');
-          await setDoc(docRef, { gasUrl, sheetUrl, updatedAt: Date.now() }, { merge: true });
-          window.showToast('已儲存 Google 試算表設定並同步至雲端！');
-        } catch (err) {
-          window.showToast('已套用設定（本機模式）。');
-        }
-      } else {
-        window.showToast('已儲存 Google 試算表設定！');
-      }
-    };
-
-    // 渲染後台報名名單表格與統計數字
-    function renderAdminTable() {
-      const tbody = document.getElementById('adminTableBody');
-      if (!tbody) return;
-
-      let totalStudents = allRegistrations.length;
-      let totalMembers = 0;
-      let totalRevenue = 0;
-      let paidRevenue = 0;
-
-      allRegistrations.forEach(r => {
-        if (r.hasMembership) totalMembers++;
-        const amt = Number(r.amount) || 0;
-        totalRevenue += amt;
-        if (r.paymentStatus === '已收款') paidRevenue += amt;
-      });
-
-      document.getElementById('statTotalStudents').textContent = `${totalStudents} 人`;
-      document.getElementById('statTotalMembers').textContent = `${totalMembers} 人`;
-      document.getElementById('statTotalRevenue').textContent = `NT$ ${totalRevenue.toLocaleString()}`;
-      document.getElementById('statPaidRevenue').textContent = `NT$ ${paidRevenue.toLocaleString()}`;
-
-      if (allRegistrations.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="8" class="py-10 text-center text-slate-500">目前尚無報名資料，可先至前台填寫測試報名！</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = allRegistrations.map(r => {
-        const isPaid = r.paymentStatus === '已收款';
-        const statusBtnClass = isPaid
-          ? 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40 hover:bg-emerald-500/30'
-          : 'bg-amber-500/20 text-amber-300 border-amber-500/40 hover:bg-amber-500/30';
-
-        return `
-          <tr class="hover:bg-navy-800/50 transition">
-            <td class="py-3.5 px-4">
-              <div class="font-extrabold text-accent-cyan">${escapeHtml(r.orderId)}</div>
-              <div class="text-[11px] text-slate-400">${escapeHtml(r.timestamp)}</div>
-            </td>
-            <td class="py-3.5 px-4">
-              <div class="font-bold text-white">${escapeHtml(r.studentName)}</div>
-              <div class="text-xs text-slate-400">${escapeHtml(r.studentGrade)}</div>
-            </td>
-            <td class="py-3.5 px-4 text-slate-300">${escapeHtml(r.diet)}</td>
-            <td class="py-3.5 px-4">
-              ${r.hasMembership
-                ? '<span class="px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-300 text-xs font-bold">是 (+250)</span>'
-                : '<span class="text-slate-500 text-xs">否</span>'}
-            </td>
-            <td class="py-3.5 px-4">
-              <div class="font-bold text-slate-200">${escapeHtml(r.parentName)}</div>
-              <div class="text-xs text-slate-400">${escapeHtml(r.parentPhone)}｜Line: ${escapeHtml(r.parentLine)}</div>
-            </td>
-            <td class="py-3.5 px-4 font-mono text-amber-300">${r.bankLastFive ? escapeHtml(r.bankLastFive) : '-'}</td>
-            <td class="py-3.5 px-4 font-black text-white">NT$ ${Number(r.amount).toLocaleString()}</td>
-            <td class="py-3.5 px-4">
-              <button onclick="togglePaymentStatus('${escapeHtml(r.rowId)}', '${escapeHtml(r.paymentStatus)}')" class="px-3 py-1.5 rounded-lg border text-xs font-extrabold transition ${statusBtnClass}">
-                ${isPaid ? '<i class="fa-solid fa-check mr-1"></i> 已收款' : '<i class="fa-regular fa-clock mr-1"></i> 未對帳'}
-              </button>
-            </td>
-          </tr>
-        `;
-      }).join('');
-    }
-
-    // 切換對帳狀態（未對帳 <-> 已收款）
-    window.togglePaymentStatus = async function(rowId, currentStatus) {
-      const nextStatus = currentStatus === '已收款' ? '未對帳' : '已收款';
-      if (db && currentUser) {
-        try {
-          const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'camp_registrations', rowId);
-          await updateDoc(docRef, { paymentStatus: nextStatus });
-          window.showToast(`已更新狀態為「${nextStatus}」`);
-        } catch (err) {
-          window.showToast('更新狀態失敗，請檢查網路連線。');
-        }
-      } else {
-        const target = allRegistrations.find(item => item.rowId === rowId);
-        if (target) target.paymentStatus = nextStatus;
-        renderAdminTable();
-        window.showToast(`已更新狀態為「${nextStatus}」`);
-      }
-    };
-
-    // 一鍵匯出 CSV 表格（含 UTF-8 BOM，Excel 與 Google 試算表開啟不亂碼）
-    window.exportToCSV = function() {
-      if (allRegistrations.length === 0) {
-        window.showToast('目前尚無報名資料可匯出！');
-        return;
-      }
-      const headers = [
-        '報名時間', '報名編號', '學員姓名', '就讀年級', '飲食需求',
-        '加購選手註冊(+250)', '家長姓名', '聯絡電話', 'Line ID',
-        '匯款帳號後五碼', '應繳金額', '備註', '對帳狀態'
-      ];
-
-      const csvRows = [headers.join(',')];
-      allRegistrations.forEach(r => {
-        const row = [
-          `"${(r.timestamp || '').replace(/"/g, '""')}"`,
-          `"${(r.orderId || '').replace(/"/g, '""')}"`,
-          `"${(r.studentName || '').replace(/"/g, '""')}"`,
-          `"${(r.studentGrade || '').replace(/"/g, '""')}"`,
-          `"${(r.diet || '').replace(/"/g, '""')}"`,
-          `"${r.hasMembership ? '是 (+250)' : '否'}"`,
-          `"${(r.parentName || '').replace(/"/g, '""')}"`,
-          `"${(r.parentPhone || '').replace(/"/g, '""')}"`,
-          `"${(r.parentLine || '').replace(/"/g, '""')}"`,
-          `"${(r.bankLastFive || '').replace(/"/g, '""')}"`,
-          r.amount || 0,
-          `"${(r.notes || '').replace(/"/g, '""')}"`,
-          `"${(r.paymentStatus || '未對帳').replace(/"/g, '""')}"`
-        ];
-        csvRows.push(row.join(','));
-      });
-
-      const blob = new Blob(['\uFEFF' + csvRows.join('\n')], { type: 'text/csv;charset=utf-8;' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `K聯盟寒假足球無人機體驗營_報名名單_${new Date().toISOString().slice(0, 10)}.csv`;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-      window.showToast('已匯出 CSV 報名總表！');
-    };
-
-    // 關閉報名成功確認視窗
-    window.closeSuccessModal = function() {
-      document.getElementById('successModal').classList.add('hidden');
-    };
-
-    // 跨環境剪貼簿複製函式
     function copyTextToClipboard(text, successMessage) {
       const textarea = document.createElement('textarea');
       textarea.value = text;
@@ -1496,11 +852,11 @@
     }
 
     window.copySummary = function() {
-      copyTextToClipboard(document.getElementById('summaryOutput').textContent, '已複製報名摘要！請貼上至官方 Line 核對');
+      copyTextToClipboard(document.getElementById('summaryOutput').textContent, '已複製報名摘要；請妥善保存');
     };
 
     window.copyShareText = function() {
-      const shareText = `⚽🚁【2027 寒假限定｜宜蘭五結科技營隊】\nK LEAGUE 東部地區營運中心《寒假足球無人機 1 日體驗營》開放報名！\n✅ 親手組裝球形無人機＋遙控器對頻\n✅ 全罩式安全隔離網實飛＋3v3 模擬對抗賽\n✅ 報名費 NT$ 4,000（含午餐、保險、官方結業證書，完訓直接把足球無人機整組帶回家！）\n📍 地點：宜蘭縣五結鄉上四村福德路 163 號\n👉 線上報名網址：${window.location.href}`;
+      const shareText = `⚽🚁【2027/1/30（六）｜宜蘭五結足球無人機體驗營】\nK LEAGUE 東部地區營運中心《寒假足球無人機 1 日體驗營》活動資訊\n✅ 親手組裝球形無人機＋遙控器對頻\n✅ 全罩式安全隔離網實飛＋3v3 模擬對抗賽\n✅ 報名費 NT$ 4,000（含午餐、保險、官方結業證書，完訓直接把足球無人機整組帶回家！）\n📅 活動時間：2027/1/30（六） 08:45–16:30\n📍 地點：宜蘭縣五結鄉上四村福德路 163 號\n💬 官方 LINE：@643tetqv https://line.me/R/ti/p/%40643tetqv\n📣 Facebook 社團：https://www.facebook.com/share/g/1A8F6pDU1T/\n👉 活動及報名須知：${window.location.href}`;
       copyTextToClipboard(shareText, '已複製揪團分享文案（含網址），快貼到家長群組吧！');
     };
 
@@ -1508,34 +864,155 @@
       copyTextToClipboard(window.location.href, '已複製報名網頁連結！');
     };
 
-    window.copyGasCode = function() {
-      copyTextToClipboard(document.getElementById('gasCodeBlock').textContent, '已複製 Google Apps Script 程式碼！');
+    const BASE_FEE = 4000;
+    const MEMBERSHIP_FEE = 250;
+    // Production: set this to the verified, owner-managed Apps Script /exec URL.
+    // The local staging server sets it to its own /api/register handler.
+    const REGISTRATION_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxWBPOwsNvvnorJbfwfTs_c8mG2WyOtWx7ZdAA3muc2y94wHl7hfcTPemqPkFiON_8u/exec';
+    const form = document.getElementById('registrationForm');
+    const submit = document.getElementById('submitBtn');
+    const status = document.getElementById('registrationStatus');
+    const field = (id) => document.getElementById(id).value.trim();
+    const student = (name,i) => form.querySelector('[name="' + name + '_' + i + '"]');
+    const pendingStorageKey = 'kleague-winter-camp:pending:' + REGISTRATION_ENDPOINT;
+    // Keep only an opaque ID in this tab. The server checks the content of any saved retry.
+    let pending = null;
+    let sending = false;
+    let reviewedKey = null;
+    const review = document.getElementById('registrationReview');
+    const reviewHeading = document.getElementById('reviewHeading');
+    const reviewSummary = document.getElementById('reviewSummary');
+    const submitLabel = document.getElementById('submitLabel');
+    const editRegistration = document.getElementById('editRegistrationBtn');
+    const resetReview = () => {
+      reviewedKey = null;
+      review.hidden = true;
+      reviewSummary.textContent = '';
+      submitLabel.textContent = '核對報名資料與費用';
     };
-
-    // 防 XSS 跳脫函式
-    function escapeHtml(str) {
-      if (!str) return '';
-      return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
-    }
-
-    // 監聽人數切換
-    document.getElementById('studentCount').addEventListener('change', (e) => {
-      const count = parseInt(e.target.value, 10) || 1;
-      renderStudentFields(count);
-      window.updatePriceCalculation();
+    form.addEventListener('input', () => { if (reviewedKey !== null) resetReview(); });
+    editRegistration.addEventListener('click', () => {
+      if (sending) return;
+      resetReview();
+      document.getElementById('studentCount').focus();
     });
-
-    // 初始化
-    window.addEventListener('DOMContentLoaded', () => {
-      renderStudentFields(1);
-      window.updatePriceCalculation();
-      syncSettingsToUI();
-      initCloudDatabase();
+    if (REGISTRATION_ENDPOINT) {
+      submit.disabled = false;
+      status.textContent = '送出後須等主辦方通知確認名額及付款方式。';
+      try {
+        const savedId = sessionStorage.getItem(pendingStorageKey);
+        if (/^[a-f\d]{8}(?:-[a-f\d]{4}){3}-[a-f\d]{12}$/i.test(savedId || '')) {
+          pending = {requestId:savedId,key:null};
+          status.textContent = '上次送出結果尚未確認。請在此分頁重新填寫原報名內容再送出；不要先付款。';
+        }
+      } catch (_) { /* The submit handler checks storage before sending. */ }
+    } else {
+      status.textContent = '線上報名尚未開放，請勿先付款。';
+    }
+    renderStudentFields(1);
+    window.updatePriceCalculation();
+    window.closeSuccessModal = () => {
+      document.getElementById('successModal').classList.add('hidden');
+      document.getElementById('summaryOutput').textContent = '';
+    };
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!REGISTRATION_ENDPOINT || sending || !form.reportValidity()) return;
+      const count = Number(field('studentCount'));
+      if (!Number.isInteger(count) || count < 1 || count > 4) return;
+      const payload = {
+        parentName:field('parentName'),parentPhone:field('parentPhone'),
+        parentLine:field('parentLine'),notes:field('notes'),
+        students:Array.from({length:count}, (_,n) => {
+          const i=n+1;
+          return {studentName:student('studentName',i).value.trim(),
+            studentGrade:student('studentGrade',i).value.trim(),diet:student('studentDiet',i).value.trim(),
+            hasMembership:student('studentMember',i).checked};
+        })
+      };
+      const key = JSON.stringify(payload);
+      if (pending?.key != null && pending.key !== key) {
+        status.textContent = '前一次送出結果還沒確認。請恢復原內容再重試，或先向主辦方確認，避免重複登記。';
+        return;
+      }
+      const expectedTotal = payload.students.reduce((sum,s)=>sum+BASE_FEE+(s.hasMembership?MEMBERSHIP_FEE:0),0);
+      const money = n => 'NT$ ' + n.toLocaleString('zh-TW');
+      if (reviewedKey !== key) {
+        reviewedKey = key;
+        reviewSummary.textContent = [
+          ...payload.students.map((s,i) => (i+1) + '. ' + s.studentName + '｜' + s.studentGrade + '｜飲食：' + s.diet +
+            '｜' + (s.hasMembership ? '含加購' : '未加購') + '｜' + money(BASE_FEE + (s.hasMembership ? MEMBERSHIP_FEE : 0))),
+          '家長聯絡：' + payload.parentName + '｜' + payload.parentPhone + '｜LINE：' + payload.parentLine,
+          ...(payload.notes ? ['備註：' + payload.notes] : []),
+          '費用合計：' + money(expectedTotal) + '（此頁不收款）'
+        ].join('\n');
+        review.hidden = false;
+        reviewHeading.focus();
+        submitLabel.textContent = '確認並送出報名資料';
+        status.textContent = '請核對上方學員、聯絡資料與費用。目前尚未送出。';
+        return;
+      }
+      try {
+        if (!pending) {
+          const requestId = crypto.randomUUID();
+          sessionStorage.setItem(pendingStorageKey, requestId);
+          pending = {key,requestId};
+        }
+      } catch (_) {
+        status.textContent = '此瀏覽器無法保留報名識別碼，資料尚未送出。請允許網站使用分頁儲存後重試。';
+        return;
+      }
+      const requestId = pending.requestId;
+      sending = true;
+      submit.disabled = true;
+      editRegistration.disabled = true;
+      status.textContent = '正在存入報名名單，請勿關閉頁面…';
+      const controls = [...form.querySelectorAll('input,select,textarea')].filter(el=>!el.disabled);
+      controls.forEach(el=>{el.disabled=true;});
+      try {
+        const response = await fetch(REGISTRATION_ENDPOINT, {
+          method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+          credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(18000),
+          body:JSON.stringify({...payload,requestId})
+        });
+        if (!response.ok) throw new Error('http');
+        const receipt = await response.json();
+        if (receipt?.ok === false && (receipt.code === 'conflict' ||
+            (receipt.code === 'invalid' && pending.key === null))) {
+          status.textContent = '無法確認這次填寫與上次相同。請恢復原報名內容再重試，或向主辦方確認；不要另開分頁重報。';
+          return;
+        }
+        if (receipt?.ok === false && ['invalid','full'].includes(receipt.code)) {
+          sessionStorage.removeItem(pendingStorageKey);
+          pending = null;
+          status.textContent = receipt.code === 'full' ? '剩餘名額不足，此次未存入任何學員。' : '資料未送出，請檢查欄位內容。';
+          return;
+        }
+        if (receipt?.ok !== true || receipt.requestId !== requestId ||
+            !/^KL-[A-F0-9]{12}$/.test(receipt.orderId || '') ||
+            !Array.isArray(receipt.rowIds) || receipt.rowIds.length !== count ||
+            receipt.rowIds.some((id,i)=>id !== requestId+'-'+(i+1)) ||
+            receipt.total !== expectedTotal) {
+          throw new Error('receipt');
+        }
+        sessionStorage.removeItem(pendingStorageKey);
+        pending = null;
+        document.getElementById('summaryOutput').textContent =
+          '報名編號：'+receipt.orderId+'\n收到資料：'+count+' 位學員\n費用合計（未收款）：NT$ '+receipt.total.toLocaleString('zh-TW')+'\n請等主辦方通知確認名額與付款方式。';
+        document.getElementById('successModal').classList.remove('hidden');
+        form.reset();
+        resetReview();
+        renderStudentFields(1);
+        window.updatePriceCalculation();
+        status.textContent = '資料已存入名單。這不是錄取或付款通知。';
+      } catch (_) {
+        status.textContent = '目前無法確認是否存檔。請在此分頁用原內容重試，不要另開分頁重報，也不要先付款。';
+      } finally {
+        controls.forEach(el=>{el.disabled=false;});
+        sending = false;
+        editRegistration.disabled = false;
+        submit.disabled = false;
+      }
     });
   </script>
 </body>
